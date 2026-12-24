@@ -1,5 +1,6 @@
 name: Something doesn't work
 description: Report a fault in the app or on the website
+labels: [bug]
 body:
   - type: markdown
     attributes:
