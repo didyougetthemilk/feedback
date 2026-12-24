@@ -1,0 +1,31 @@
+name: Something doesn't work
+description: Report a fault in the app or on the website
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or German, as you like. **This page is public:** please leave out linking codes, recovery codes and anything private in screenshots.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      description: What did you tap or type before? "It happened only once" is fine too.
+  - type: input
+    id: device
+    attributes:
+      label: Phone or computer, and browser
+      placeholder: Pixel 9, Chrome, from the home screen
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the app
+      description: It stands in the settings, under "About the app".

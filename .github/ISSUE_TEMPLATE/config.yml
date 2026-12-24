@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: An idea or a question
+    url: https://github.com/didyougetthemilk/feedback/discussions
+    about: Discussions are the better place for these.
